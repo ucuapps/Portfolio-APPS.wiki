@@ -92,7 +92,12 @@ You are now fully ready to work on Portfolio-APPS!
 If you work with Windows OS, be ready for some troubles, as you won't be ble to install all the libraries and there might be some troubles with database set up.
 Still, follow this cheat-sheet for a little help :)
 ==Prerequisities==
+At the beginning check all  the '''prerequisites''':
+* install latest [https://www.python.org/downloads/ '''python''' release]
+* install '''virtualenv''' library
+   pip install virtualenv
 ==Database set-up==
 ==Virtual environment creation==
 ==Project set up==
 ==Social login set-up==
+Go and check [Social login set up cheat-sheet for Linux].
