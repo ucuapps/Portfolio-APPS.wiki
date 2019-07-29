@@ -58,7 +58,7 @@ make database migrations, collect statics and start the server.
 ----
 If you get errors like this
    django.db.utils.OperationalError: FATAL:  role "solia" does not exist
-go into the '''portfolio/settings.py''' file and edit the value of environment variables by hands
+go into the '''portfolio/settings.py''' file and edit the value of environment variables by hands like this
    DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -89,3 +89,10 @@ You are now fully ready to work on Portfolio-APPS!
 ----
 
 =Windows=
+If you work with Windows OS, be ready for some troubles, as you won't be ble to install all the libraries and there might be some troubles with database set up.
+Still, follow this cheat-sheet for a little help :)
+==Prerequisities==
+==Database set-up==
+==Virtual environment creation==
+==Project set up==
+==Social login set-up==
