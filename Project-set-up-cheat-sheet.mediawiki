@@ -41,7 +41,7 @@ After activating your virtual environment you need to install the libraries need
 Create directories for static files
    mkdir -p static/media static/static static/static-only
 In project root directory create '''.env''' file consisting environment variables listed
-   export USER="database_user_name"   # postgres
+   export USER="database_user_name"   # usually postgres
    export PASSWORD="database_user_password"
    export EMAIL_HOST_USER="email_adress"
    export EMAIL_HOST_PASSWORD="email_password"
