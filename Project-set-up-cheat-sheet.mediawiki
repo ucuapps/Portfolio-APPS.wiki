@@ -75,8 +75,11 @@ After you started the app, the final step is to set-up social login service.
 Create an admin account for your app
    ./manage.py createsuperuser
 Enter the username, e-mail address, and password.
-Start the app and log in as admin at '''127.0.0.1:8000/admin'''
-
+Start the app and log in as admin at '''http://127.0.0.1:8000/admin'''
+Go into '''Social accounts''' section and find '''Social application'''.
+Visit [https://console.developers.google.com/ Google developers console] and create your own OAuth app.
+After that enter '''Client id''' and '''Secret key''' in the Django administrator page. 
+Follow [https://medium.com/@pablo127/google-api-authentication-with-oauth-2-on-the-example-of-gmail-a103c897fd98 this tutorial] for better help.
 ----
 
 =Windows=
