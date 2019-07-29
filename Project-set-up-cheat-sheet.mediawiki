@@ -48,11 +48,17 @@ In project root directory create '''.env''' file consisting environment variable
 ''P.S.'' If you use '''gmail''' email for Portfolio-APPS development don't forget to [https://myaccount.google.com/lesssecureapps?pli=1 activate '''less secure''' option] for your account, otherwise the app won't be able to send any mesages.
 To finally start the app you need to update environment variables
    . .env
-make database migrations and start the server.
+make database migrations, collect statics and start the server.
    chmod +x manage.py
    ./manage.py makemigrations
    ./manage.py migrate
+   ./manage.py collectstatic
+
    ./manage.py runserver
+
+==Social login set-up==
+After you started the app, the final step is to set-up social login service.
+Login as 
 ----
 
 =Windows=
