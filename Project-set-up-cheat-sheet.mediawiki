@@ -8,7 +8,7 @@ At the beginning check all  the '''prerequisites''':
    sudo apt-get install python3-pip
    sudo pip3 install virtualenv
 
-==Database set-up==
+==Database set up==
 As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, you need to install it and create your local database:
    sudo apt-get install postgresql postgresql-contrib 
 
@@ -72,8 +72,8 @@ go into the '''portfolio/settings.py''' file and edit the value of environment v
 '''WARNING:''' don't commit your edited '''settings.py''' file to the repository!
 ----
 
-==Social login set-up==
-After you started the app, the final step is to set-up social login service.
+==Social login set up==
+After you started the app, the final step is to set up social login service.
 Create an admin account for your app
    ./manage.py createsuperuser
 Enter the username, e-mail address, and password.
@@ -99,7 +99,7 @@ At the beginning check all  the '''prerequisites''':
 * install '''virtualenv''' library
    pip install virtualenv
 
-==Database set-up==
+==Database set up==
 To create and manage PostgreSQL database you need to download [https://www.postgresql.org/download/windows/ PostgreSQL installer] and following all the instructions given install PostgreSQL service on your device.
 
 You can follow [http://www.postgresqltutorial.com/install-postgresql/ this tutorial] if you have any struggles during the installation process. 
@@ -151,7 +151,7 @@ To finally start the app you need to make database migrations, collect statics a
 
    python manage.py runserver
 
-==Social login set-up==
-Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set-up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
+==Social login set up==
+Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
 
 It works for Windows and for any other OS as well.
