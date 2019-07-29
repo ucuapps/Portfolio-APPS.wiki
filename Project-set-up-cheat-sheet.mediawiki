@@ -1,6 +1,6 @@
 This cheat-sheet will help you to set up your workspace for a better development process.
 
-=Linux=
+=For Linux OS=
 We highly suggest choosing Linux OS while working on [https://github.com/ucuapps/Portfolio-APPS Portfolio-APPS] as you will be able to use all the libraries and packages needed as well as omit database errors etc.
 
 ==Prerequisities==
@@ -90,7 +90,7 @@ Follow [https://medium.com/@pablo127/google-api-authentication-with-oauth-2-on-t
 You are now fully ready to work on Portfolio-APPS! 
 ----
 
-=Windows=
+=For Windows OS=
 If you work with Windows OS, be ready for some troubles, as you won't be ble to install all the libraries and there might be some troubles with database set up.
 Still, follow this cheat-sheet for a little help :)
 ==Prerequisities==
