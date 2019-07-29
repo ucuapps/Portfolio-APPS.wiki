@@ -67,8 +67,9 @@ go into the '''portfolio/settings.py''' file and edit the value of environment v
         'PASSWORD': 'password',   # your user password
         'HOST': 'localhost',
         'PORT': '',
-
     }
+'''WARNING:''' don't commit your edited '''settings.py''' file to the repository!
+----
 
 ==Social login set-up==
 After you started the app, the final step is to set-up social login service.
@@ -96,9 +97,45 @@ At the beginning check all  the '''prerequisites''':
 * install latest [https://www.python.org/downloads/ '''python''' release]
 * install '''virtualenv''' library
    pip install virtualenv
+
 ==Database set-up==
+
 ==Virtual environment creation==
+
 ==Project set up==
+After activating your virtual environment you need to install the libraries needed
+   pip install -r requirements.txt
+Create directories for static files
+   mkdir static/media
+   mkdir static/static
+   mkdir static/static-only
+Now,you need to set up the values of environment variables. 
+
+Go into the '''portfolio/settings.py''' file and edit the value of environment variables by hands like this
+   DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'portfoliouser',
+        'USER': 'username',  # your username
+        'PASSWORD': 'password',   # your user password
+        'HOST': 'localhost',
+        'PORT': '',
+    }
+Edit, as well, values of
+   'EMAIL_HOST_USER': 'your_email',
+   'EMAIL_HOST_PASSWORD': 'email_password',
+
+'''WARNING:''' don't commit your edited '''settings.py''' file to the repository!
+
+If you want to use '''gmail''' email for Portfolio-APPS development don't forget to [https://myaccount.google.com/lesssecureapps?pli=1 activate '''less secure''' option] for your account, otherwise, the app won't be able to send any mesages.
+
+To finally start the app you need to make database migrations, collect statics and start the server.
+   python manage.py makemigrations
+   python manage.py migrate
+   python manage.py collectstatic
+
+   python manage.py runserver
+
 ==Social login set-up==
 Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set-up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
 
