@@ -152,6 +152,6 @@ To finally start the app you need to make database migrations, collect statics a
    python manage.py runserver
 
 ==Social login set up==
-Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
+Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set-up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
 
 It works for Windows and for any other OS as well.
