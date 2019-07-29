@@ -18,7 +18,7 @@ As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, yo
    su - postgres   # switch to postres user
    psql   # enter PostgreSQL shell
 In the PostgreSQL shell type 
-   CREATE DATABASE portfoliouser;
+   CREATE DATABASE portfoliouser;   # check the spelling of database name, it should be exact like the one written in settings.py 
 Check if the database have been successfully created by typing 
   \l   # lists all the postgres databases 
 in the shell.
@@ -99,6 +99,14 @@ At the beginning check all  the '''prerequisites''':
    pip install virtualenv
 
 ==Database set-up==
+To create and manage PostgreSQL database you need to download [https://www.postgresql.org/download/windows/ PostgreSQL installer] and following all the instructions given install PostgreSQL service on your device.
+
+You can follow [http://www.postgresqltutorial.com/install-postgresql/ this tutorial] if you have any struggles during the installation process. 
+
+After successful installation, open PostgreSQL shell and type the following command to create the database:
+   CREATE DATABASE portfoliouser;   # check the spelling of database name, it should be exact like the one written in settings.py 
+You can check if the database was created by typing
+   \l   # lists all the PostgreSQL databases
 
 ==Virtual environment creation==
 For a more convenient development process create virtual environment with the following command in your project directory:
