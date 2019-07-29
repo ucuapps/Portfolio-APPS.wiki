@@ -101,3 +101,5 @@ At the beginning check all  the '''prerequisites''':
 ==Project set up==
 ==Social login set-up==
 Go and check [https://github.com/ucuapps/Portfolio-APPS/wiki/Project-set-up-cheat-sheet#Social_login_setup Social login set up cheat-sheet for Linux].
+
+It works for Windows and for any other OS as well.
