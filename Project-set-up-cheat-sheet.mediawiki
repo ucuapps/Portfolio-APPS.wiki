@@ -55,6 +55,20 @@ make database migrations, collect statics and start the server.
    ./manage.py collectstatic
 
    ./manage.py runserver
+----
+If you get errors like this
+   django.db.utils.OperationalError: FATAL:  role "solia" does not exist
+go into the '''portfolio/settings.py''' file and edit the value of environment variables by hands
+   DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'portfoliouser',
+        'USER': 'username',  # your username
+        'PASSWORD': 'password',   # your user password
+        'HOST': 'localhost',
+        'PORT': '',
+
+    }
 
 ==Social login set-up==
 After you started the app, the final step is to set-up social login service.
