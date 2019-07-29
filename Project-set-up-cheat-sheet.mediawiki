@@ -1,8 +1,27 @@
-This cheat-sheet will help you to set up your workspace for better development process!
+This cheat-sheet will help you to set up your workspace for a better development process.
 
 =Linux=
 We highly suggest choosing Linux OS while working on [https://github.com/ucuapps/Portfolio-APPS Portfolio-APPS] as you will be able to use all the libraries and packages needed as well as omit database errors etc.
 
+At the beginning check all  the '''prerequisites''':
+   sudo apt-get install python3-pip
+   sudo pip3 install virtualenv
+As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, you need to install it and create your local database:
+   sudo apt-get install postgresql postgresql-contrib 
+
+   sudo update-rc.d postgresql enable
+   service postgresql start
+
+   su - postgres
+   psql  # enter PostgreSQL shell
+   
+In the PostgreSQL shell type 
+   CREATE DATABASE portfoliuser;
+Check if the database have been successfully created by typing 
+  \l  # lists all the postgres databases 
+in the shell.
+
+   # for a detailed tutorial check on PostgreSQL official documentation
 ----
 
 =Windows=
