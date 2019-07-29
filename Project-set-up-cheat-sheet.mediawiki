@@ -25,7 +25,7 @@ Check if the database have been successfully created by typing
 in the shell.
 Exit PostgreSQL shell by typing
    \q
-You can switch to your user of root by
+You can switch to your user or root by
    exit
 For a detailed tutorial check on [https://www.postgresql.org/docs/ PostgreSQL official documentation].
 
