@@ -1,1 +1,1 @@
-_Portfolio-APPS by APPS@UCU_
+_Portfolio by APPS@UCU_
