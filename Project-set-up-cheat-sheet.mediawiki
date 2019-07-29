@@ -29,7 +29,7 @@ You can switch to your user of root by
 For a detailed tutorial check on [https://www.postgresql.org/docs/ PostgreSQL official documentation].
 
 ==Virtual environment creation==
-For a more convenient development process create virtual environment with the following command:
+For a more convenient development process create virtual environment with the following command in your project directory:
    virtualenv venv -p /usr/bin/python3.5
 Use  
    source venv/bin/activate
@@ -101,6 +101,11 @@ At the beginning check all  the '''prerequisites''':
 ==Database set-up==
 
 ==Virtual environment creation==
+For a more convenient development process create virtual environment with the following command in your project directory:
+   virtualenv venv
+Use  
+   \path\to\env\Scripts\activate.bat
+to activate your virtual environment.
 
 ==Project set up==
 After activating your virtual environment you need to install the libraries needed
