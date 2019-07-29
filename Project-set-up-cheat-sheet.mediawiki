@@ -18,7 +18,7 @@ As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, yo
    su - postgres   # switch to postres user
    psql   # enter PostgreSQL shell
 In the PostgreSQL shell type 
-   CREATE DATABASE portfoliuser;
+   CREATE DATABASE portfoliouser;
 Check if the database have been successfully created by typing 
   \l   # lists all the postgres databases 
 in the shell.
