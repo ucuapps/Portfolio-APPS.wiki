@@ -35,13 +35,24 @@ Use
    source venv/bin/activate
 to activate your virtual environment.
 
-==Proejct set up==
+==Project set up==
 After activating your virtual environment you need to install the libraries needed
    pip3 install -r requirements.txt
 Create directories for static files
    mkdir -p static/media static/static static/static-only
-In project root directory create '''.env''' file consisting of the following
-   export 
+In project root directory create '''.env''' file consisting environment variables listed
+   export USER="database_user_name"   # postgres
+   export PASSWORD="database_user_password"
+   export EMAIL_HOST_USER="email_adress"
+   export EMAIL_HOST_PASSWORD="email_password"
+''P.S.'' If you use '''gmail''' email for Portfolio-APPS development don't forget to [https://myaccount.google.com/lesssecureapps?pli=1 activate '''less secure''' option] for your account, otherwise the app won't be able to send any mesages.
+To finally start the app you need to update environment variables
+   . .env
+make database migrations and start the server.
+   chmod +x manage.py
+   ./manage.py makemigrations
+   ./manage.py migrate
+   ./manage.py runserver
 ----
 
 =Windows=
