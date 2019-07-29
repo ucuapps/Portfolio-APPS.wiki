@@ -33,14 +33,15 @@ For a more convenient development process create virtual environment with the fo
    virtualenv venv -p /usr/bin/python3.5
 Use  
    source venv/bin/activate
-to activate you virtual environment.
+to activate your virtual environment.
 
 ==Proejct set up==
 After activating your virtual environment you need to install the libraries needed
    pip3 install -r requirements.txt
 Create directories for static files
    mkdir -p static/media static/static static/static-only
-
+In project root directory create '''.env''' file consisting of the following
+   export 
 ----
 
 =Windows=
