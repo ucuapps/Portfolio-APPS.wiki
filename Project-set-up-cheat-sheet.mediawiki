@@ -1,0 +1,8 @@
+This cheat-sheet will help you to set up your workspace for better development process!
+
+=Linux=
+We highly suggest choosing Linux OS while working on [https://github.com/ucuapps/Portfolio-APPS Portfolio-APPS] as you will be able to use all the libraries and packages needed as well as omit database errors etc.
+
+----
+
+=Windows=
