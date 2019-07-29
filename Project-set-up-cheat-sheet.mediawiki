@@ -58,7 +58,11 @@ make database migrations, collect statics and start the server.
 
 ==Social login set-up==
 After you started the app, the final step is to set-up social login service.
-Login as 
+Create an admin account for your app
+   ./manage.py createsuperuser
+Enter the username, e-mail address, and password.
+Start the app and log in as admin at '''127.0.0.1:8000/admin'''
+
 ----
 
 =Windows=
