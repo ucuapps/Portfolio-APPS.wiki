@@ -1,15 +1,15 @@
 This cheat-sheet will help you to set up your workspace for a better development process.
 
 =Linux=
- We highly suggest choosing Linux OS while working on [https://github.com/ucuapps/Portfolio-APPS Portfolio-APPS] as you will be able to use all the libraries and packages needed as well as omit database errors etc.
+We highly suggest choosing Linux OS while working on [https://github.com/ucuapps/Portfolio-APPS Portfolio-APPS] as you will be able to use all the libraries and packages needed as well as omit database errors etc.
 
 ==Prerequisities==
- At the beginning check all  the '''prerequisites''':
+At the beginning check all  the '''prerequisites''':
    sudo apt-get install python3-pip
    sudo pip3 install virtualenv
 
 ==Database set-up==
- As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, you need to install it and create your local database:
+As this project uses [https://www.postgresql.org/ '''PostgreSQL'''] database, you need to install it and create your local database:
    sudo apt-get install postgresql postgresql-contrib 
 
    sudo update-rc.d postgresql enable
@@ -17,36 +17,36 @@ This cheat-sheet will help you to set up your workspace for a better development
 
    su - postgres   # switch to postres user
    psql   # enter PostgreSQL shell
- In the PostgreSQL shell type 
+In the PostgreSQL shell type 
    CREATE DATABASE portfoliouser;
- Check if the database have been successfully created by typing 
+Check if the database have been successfully created by typing 
   \l   # lists all the postgres databases 
 in the shell.
- Exit PostgreSQL shell by typing
+Exit PostgreSQL shell by typing
    \q
- You can switch to your user of root by
+You can switch to your user of root by
    exit
- For a detailed tutorial check on [https://www.postgresql.org/docs/ PostgreSQL official documentation].
+For a detailed tutorial check on [https://www.postgresql.org/docs/ PostgreSQL official documentation].
 
 ==Virtual environment creation==
- For a more convenient development process create virtual environment with the following command:
+For a more convenient development process create virtual environment with the following command:
    virtualenv venv -p /usr/bin/python3.5
- Use  
+Use  
    source venv/bin/activate
 to activate your virtual environment.
 
 ==Project set up==
- After activating your virtual environment you need to install the libraries needed
+After activating your virtual environment you need to install the libraries needed
    pip3 install -r requirements.txt
- Create directories for static files
+Create directories for static files
    mkdir -p static/media static/static static/static-only
- In project root directory create '''.env''' file consisting environment variables listed
+In project root directory create '''.env''' file consisting environment variables listed
    export USER="database_user_name"   # usually postgres
    export PASSWORD="database_user_password"
    export EMAIL_HOST_USER="email_adress"
    export EMAIL_HOST_PASSWORD="email_password"
- ''P.S.'' If you use '''gmail''' email for Portfolio-APPS development don't forget to [https://myaccount.google.com/lesssecureapps?pli=1 activate '''less secure''' option] for your account, otherwise the app won't be able to send any mesages.
- To finally start the app you need to update environment variables
+''P.S.'' If you use '''gmail''' email for Portfolio-APPS development don't forget to [https://myaccount.google.com/lesssecureapps?pli=1 activate '''less secure''' option] for your account, otherwise the app won't be able to send any mesages.
+To finally start the app you need to update environment variables
    . .env
 make database migrations, collect statics and start the server.
    chmod +x manage.py
@@ -56,7 +56,7 @@ make database migrations, collect statics and start the server.
 
    ./manage.py runserver
 ----
- If you get errors like this
+If you get errors like this
    django.db.utils.OperationalError: FATAL:  role "solia" does not exist
 go into the '''portfolio/settings.py''' file and edit the value of environment variables by hands
    DATABASES = {
@@ -71,15 +71,21 @@ go into the '''portfolio/settings.py''' file and edit the value of environment v
     }
 
 ==Social login set-up==
- After you started the app, the final step is to set-up social login service.
- Create an admin account for your app
+After you started the app, the final step is to set-up social login service.
+Create an admin account for your app
    ./manage.py createsuperuser
- Enter the username, e-mail address, and password.
- Start the app and log in as admin at '''http://127.0.0.1:8000/admin'''
- Go into '''Social accounts''' section and find '''Social application'''.
- Visit [https://console.developers.google.com/ Google developers console] and create your own OAuth app.
- After that enter '''Client id''' and '''Secret key''' in the Django administrator page. 
- Follow [https://medium.com/@pablo127/google-api-authentication-with-oauth-2-on-the-example-of-gmail-a103c897fd98 this tutorial] for better help.
+Enter the username, e-mail address, and password.
+
+Start the app and log in as admin at '''http://127.0.0.1:8000/admin'''
+
+Go into '''Social accounts''' section and find '''Social application'''.
+
+Visit [https://console.developers.google.com/ Google developers console] and create your own OAuth app.
+After that enter '''Client id''' and '''Secret key''' in the Django administrator page. 
+
+Follow [https://medium.com/@pablo127/google-api-authentication-with-oauth-2-on-the-example-of-gmail-a103c897fd98 this tutorial] for better help.
+
+You are now fully ready to work on Portfolio-APPS! 
 ----
 
 =Windows=
