@@ -1,4 +1,5 @@
 =For Linux OS=
+ssh -i calenda_rsa main@185.25.118.23
 
 ----
 
